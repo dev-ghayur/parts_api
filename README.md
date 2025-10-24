@@ -20,12 +20,9 @@
 ### 3. Install Dependencies
 ```pip install fastapi fastapi[standard]```
 
-### 4. Create the Application File
-Create a file named app.py and paste your FastAPI code into it.
-
-### 5. Run the Development Server
+### 4. Run the Development Server
 ```fastapi dev app.py```
 
-### 6. Access the API
+### 5. Access the API
 Open your browser and visit the interactive Swagger UI:
 http://127.0.0.1:8000/docs
